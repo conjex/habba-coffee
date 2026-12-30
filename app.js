@@ -126,15 +126,5 @@ $$(".reveal").forEach(el => io.observe(el));
 // safety: never leave content hidden if the observer never fires
 setTimeout(() => $$(".reveal").forEach(el => el.classList.add("is-in")), 1400);
 
-/* ---------- open / closed ---------- */
-(function openState() {
-  const now = new Date();
-  const h = now.getHours() + now.getMinutes() / 60;
-  const friday = now.getDay() === 5;
-  const open = friday ? (h >= 14 && h < 24) : (h >= 8 && h < 24);
-  const el = $("#openState");
-  if (!open) { el.textContent = "مقفول دلوقتي — اطلب على واتساب"; el.classList.add("is-closed"); }
-})();
-
 renderMenu();
 updateOrderBar();

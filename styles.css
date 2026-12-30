@@ -106,7 +106,7 @@ h2{font-size:clamp(1.5rem,5.6vw,2.4rem);line-height:1.25;font-weight:800;letter-
 .hero-body .eyebrow::before{background:var(--accent-2)}
 .hero-text{margin-top:16px;color:rgba(253,247,236,.84);max-width:44ch;font-size:16.5px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.hero-meta{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:13.5px;color:rgba(253,247,236,.72)}
+.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:22px;font-size:13.5px;color:rgba(253,247,236,.72)}
 .stars{color:#e8b76a;letter-spacing:1px}
 .stars b{color:#fdf7ec;letter-spacing:0}
 .dot{width:4px;height:4px;border-radius:50%;background:rgba(253,247,236,.4)}
