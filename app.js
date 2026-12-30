@@ -126,5 +126,6 @@ $$(".reveal").forEach(el => io.observe(el));
 // safety: never leave content hidden if the observer never fires
 setTimeout(() => $$(".reveal").forEach(el => el.classList.add("is-in")), 1400);
 
-renderMenu();
-updateOrderBar();
+function boot() { renderMenu(); updateOrderBar(); }
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+else boot();
